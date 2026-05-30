@@ -1,0 +1,22 @@
+# Build target folder
+/target/
+
+# IDE configurations
+.idea/
+*.iml
+*.iws
+.settings/
+.classpath
+.project
+.factorypath
+
+# Environment variables files
+.env
+.env.local
+
+# Compiled Java files
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz

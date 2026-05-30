@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: mediturno-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/mediturno_db}
+      database: ${MONGODB_DATABASE:mediturno_db}
+  jackson:
+    default-property-inclusion: non_null
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: 587
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+  task:
+    execution:
+      pool:
+        core-size: 4
+        max-size: 8
+
+server:
+  port: ${PORT:8080}
+  servlet:
+    context-path: /api
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:dev-secret-para-local-debe-ser-largo-de-32-bytes-minimo}
+    expiration: ${JWT_EXPIRATION:86400000}      # 24 horas en ms
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:3000}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
