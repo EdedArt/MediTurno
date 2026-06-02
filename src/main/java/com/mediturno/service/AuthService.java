@@ -34,6 +34,7 @@ public class AuthService {
                 .email(request.getEmail())
                 .password(passwordEncoder.encode(request.getPassword()))
                 .rol(request.getRol())
+                .especialidad(request.getEspecialidad())
                 .activo(true)
                 .build();
 

@@ -48,7 +48,9 @@ public class SecurityConfig {
                         .requestMatchers("/admin/**").hasRole("ADMIN")
                         // MEDICO o ADMIN
                         .requestMatchers("/medico/**").hasAnyRole("MEDICO", "ADMIN")
-                        // Cualquier autenticado (PACIENTE incluido)
+                        // Cualquier autenticado (PACIENTE incluido) para citas y médicos
+                        .requestMatchers("/citas/**", "/medicos/**").authenticated()
+                        .anyRequest().authenticated()
                 )
                 .exceptionHandling(exception -> exception
                         .authenticationEntryPoint((request, response, authException) -> {

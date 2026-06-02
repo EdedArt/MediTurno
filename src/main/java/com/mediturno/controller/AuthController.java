@@ -43,6 +43,7 @@ public class AuthController {
                 .nombre(usuario.getNombre())
                 .email(usuario.getEmail())
                 .rol(usuario.getRol())
+                .especialidad(usuario.getEspecialidad())
                 .activo(usuario.isActivo())
                 .createdAt(usuario.getCreatedAt())
                 .updatedAt(usuario.getUpdatedAt())

@@ -17,6 +17,7 @@ public class UsuarioResponse {
     private String nombre;
     private String email;
     private Rol rol;
+    private String especialidad;
     private boolean activo;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;

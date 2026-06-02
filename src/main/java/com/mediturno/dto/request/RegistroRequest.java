@@ -30,4 +30,6 @@ public class RegistroRequest {
 
     @NotNull(message = "El rol es obligatorio")
     private Rol rol;
+
+    private String especialidad;
 }

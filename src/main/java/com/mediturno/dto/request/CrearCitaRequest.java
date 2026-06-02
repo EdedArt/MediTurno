@@ -17,13 +17,11 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 public class CrearCitaRequest {
 
-    @NotBlank(message = "El ID del paciente es obligatorio")
     private String pacienteId;
 
     @NotBlank(message = "El ID del médico es obligatorio")
     private String medicoId;
 
-    @NotBlank(message = "El ID del consultorio es obligatorio")
     private String consultorioId;
 
     @NotNull(message = "La fecha y hora de la cita es obligatoria")

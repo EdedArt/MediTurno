@@ -34,6 +34,8 @@ public class Usuario implements UserDetails {
 
     private Rol rol;
 
+    private String especialidad;
+
     @Builder.Default
     private boolean activo = true;
 

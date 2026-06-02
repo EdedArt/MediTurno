@@ -30,6 +30,9 @@ public class Horario {
 
     private int duracionMinutos;
 
+    @Builder.Default
+    private boolean bloqueado = false;
+
     @CreatedDate
     private LocalDateTime createdAt;
 
