@@ -3,7 +3,8 @@ spring:
     name: mediturno-backend
   data:
     mongodb:
-      uri: ${MONGODB_URI:mongodb://localhost:27017/mediturno_db}
+      # Se actualizó el valor por defecto con tu URI de MongoDB Atlas real
+      uri: ${MONGODB_URI:mongodb+srv://edgar20arteaga06_db_user:dAFxbDekHlwmHXDw@cluster0.jql1kcc.mongodb.net/mediturno_db?retryWrites=true&w=majority&appName=Cluster0}
       database: ${MONGODB_DATABASE:mediturno_db}
   jackson:
     default-property-inclusion: non_null
